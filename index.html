@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAKEVENT — Kaikki tekemiseen liittyvä taskussasi</title>
+
+    <!-- SEO -->
+    <meta name="description" content="MAKEVENT on kaupunkiopas, joka helpottaa tapahtumien ja menojen löytämistä sekä järjestämistä. Lataa sovellus iOS:lle ja Androidille.">
+    <meta name="theme-color" content="#25193C">
+    <link rel="canonical" href="https://makevent.fi/">
+
+    <!-- Open Graph / link previews (WhatsApp, iMessage, Facebook, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MAKEVENT">
+    <meta property="og:title" content="MAKEVENT — Kaikki tekemiseen liittyvä taskussasi">
+    <meta property="og:description" content="Kaupunkiopas helpottamaan tapahtumien ja menojen löytämistä sekä järjestämistä.">
+    <meta property="og:url" content="https://makevent.fi/">
+    <meta property="og:image" content="https://makevent.fi/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="fi_FI">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MAKEVENT — Kaikki tekemiseen liittyvä taskussasi">
+    <meta name="twitter:description" content="Kaupunkiopas helpottamaan tapahtumien ja menojen löytämistä sekä järjestämistä.">
+    <meta name="twitter:image" content="https://makevent.fi/og-image.png">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="text-white min-h-screen flex flex-col overflow-x-hidden antialiased bg-[#25193C]">
+
+    <!-- Background shine + dark layer (see styles.css). -->
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-tint" aria-hidden="true"></div>
+
+    <!-- ===================== HEADER / NAV ===================== -->
+    <header class="w-full max-w-[1920px] mx-auto px-5 lg:px-10 pt-6 lg:pt-8 pb-2 relative z-50">
+
+        <!-- ===== DESKTOP top row (lg+) ===== -->
+        <div class="hidden lg:flex items-center justify-between gap-6">
+            <div class="flex flex-col items-start gap-2">
+                <a href="/" class="block select-none">
+                    <img src="Logo.png" alt="MAKEVENT" class="h-7 w-auto object-contain">
+                </a>
+            </div>
+            <a href="https://api.makevent.dev/app" class="cta-glow shrink-0 rounded-full border border-white/25 px-5 py-2.5 text-sm font-bold tracking-wide">
+                LATAA SOVELLUS
+            </a>
+        </div>
+
+        <!-- ===== DESKTOP centre nav (lg+) ===== -->
+        <nav class="hidden lg:flex items-center gap-9 text-[15px] absolute left-1/2 -translate-x-1/2 top-9">
+            <a href="/" class="grad-text font-bold nav-glow">Koti</a>
+            <a href="/meista" class="grad-text nav-glow">Meistä</a>
+            <a href="/ota-yhteytta" class="grad-text nav-glow">Ota yhteyttä</a>
+        </nav>
+
+        <!-- ===== MOBILE top row (<lg): ☰ · centred logo · download ===== -->
+        <div class="relative flex lg:hidden items-center justify-between">
+            <button id="menuBtn" type="button" aria-label="Avaa valikko" class="text-white nav-glow p-1 -ml-1">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+            <a href="/" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none">
+                <img src="Logo.png" alt="MAKEVENT" class="h-7 w-auto object-contain">
+            </a>
+            <a href="https://api.makevent.dev/app" aria-label="Lataa sovellus" class="block shrink-0">
+                <img src="logoWithBackground.png" alt="Lataa MAKEVENT-sovellus" class="h-10 w-10 rounded-xl object-cover">
+            </a>
+        </div>
+
+    </header>
+
+    <!-- ===== MOBILE MENU (full-screen overlay, <lg) ===== -->
+    <div id="mobileMenu" class="lg:hidden fixed inset-0 z-[70] hidden">
+        <div class="menu-panel absolute inset-0 overflow-hidden bg-[#25193C]">
+            <!-- same background as the page: glow sweep + dark tint -->
+            <div class="bg-glow" aria-hidden="true"></div>
+            <div class="bg-tint" aria-hidden="true"></div>
+          <div class="relative z-10 h-full flex flex-col overflow-y-auto">
+            <div class="flex items-center justify-between px-5 pt-6 shrink-0">
+                <img src="Logo.png" alt="MAKEVENT" class="h-7 w-auto object-contain">
+                <button id="menuClose" type="button" aria-label="Sulje valikko" class="text-white p-1 -mr-1">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <nav class="flex-1 flex flex-col items-center justify-center gap-8 text-3xl font-semibold py-8">
+                <a href="/" class="grad-text font-bold nav-glow">Koti</a>
+                <a href="/meista" class="grad-text">Meistä</a>
+                <a href="/ota-yhteytta" class="grad-text">Ota yhteyttä</a>
+            </nav>
+          </div>
+        </div>
+    </div>
+
+    <!-- ===================== HERO ===================== -->
+    <main class="relative z-10 w-full max-w-[1920px] mx-auto px-6 lg:px-10 flex-grow flex flex-col justify-start pt-4">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center lg:items-stretch w-full relative grow content-between lg:content-stretch">
+
+            <div class="lg:col-span-7 w-full flex justify-center items-center lg:items-end order-2 lg:order-1 relative z-30">
+                <!-- Phones frame: <picture> serves WebP (PNG fallback); srcset picks the sharpest
+                     for each screen × DPR. object-contain = never clips; fluid width = smooth scaling. -->
+                <picture>
+                    <source type="image/webp"
+                            srcset="frame.webp 1006w, frame1.5x.webp 1509w, frame2x.webp 2012w, frame3x.webp 3018w"
+                            sizes="(min-width: 1024px) 58vw, 92vw">
+                    <img src="frame.png"
+                         srcset="frame.png 1006w, frame1.5x.png 1509w, frame2x.png 2012w, frame3x.png 3018w"
+                         sizes="(min-width: 1024px) 58vw, 92vw"
+                         alt="MAKEVENT-sovellus: luo, löydä ja koe"
+                         class="w-full max-w-[640px] lg:max-w-none h-auto object-contain block drop-shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
+                </picture>
+            </div>
+
+            <div class="lg:col-span-5 text-right flex flex-col items-end justify-start order-1 lg:order-2 space-y-6 relative z-40 lg:pt-8">
+                <!-- 1 row on desktop (lg:whitespace-nowrap + fluid vw size so it always fits the
+                     column); wraps to 2 lines on mobile via the lg:hidden break. -->
+                <!-- Fixed size (no vw shrink). 1 row on wide screens; the break shows
+                     below ~1900px so it wraps cleanly into 2 lines instead of shrinking. -->
+                <h1 class="grad-text text-3xl sm:text-4xl font-light tracking-tight leading-[1.1] max-w-xl lg:max-w-none select-none">
+                    <span class="font-extrabold">Tunne kaupunki</span><br class="min-[1900px]:hidden"> kuin omat taskusi.
+                </h1>
+
+                <p class="grad-text text-xl sm:text-2xl font-semibold max-w-lg leading-relaxed">
+                    Tapahtumat, paikat ja yhteydenpito – kaikki samassa sovelluksessa.
+                </p>
+
+                <!-- Download block: caption (grad-text, a little smaller than the
+                     subtitle) + store badges. Both App Store and Google Play are
+                     live download links. -->
+                <div class="flex flex-col items-end space-y-3">
+                    <p class="grad-text text-lg sm:text-xl font-semibold leading-snug">
+                        LATAA NYT App Storesta<br>
+                        tai Google Playsta
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="https://apps.apple.com/fi/app/id6770633949" aria-label="Lataa App Storesta" class="hover:opacity-80 transition">
+                            <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/fi-fi?size=250x83" alt="Lataa App Storesta" class="h-[44px] w-auto">
+                        </a>
+                        <!-- crossorigin="anonymous" loads the badge without cookies. Without it
+                             upload.wikimedia.org sets a 1-year WMF-Uniq cookie, and evasteet.html
+                             and tietosuoja.html say the site uses no cookies. -->
+                        <a href="https://play.google.com/store/apps/details?id=fi.makevent.app" aria-label="Lataa Google Playsta" class="hover:opacity-80 transition">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Lataa Google Playsta" class="h-[44px] w-auto" crossorigin="anonymous">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="w-full pb-10 px-10 mt-auto relative z-50">
+        <!-- BABABA divider running above the footer (the hero/phones meet it). -->
+        <div class="max-w-[1920px] mx-auto h-px bg-[#BABABA]"></div>
+        <div class="max-w-[1920px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-start pt-10">
+            <div class="md:col-span-5">
+                <div class="mb-4 select-none">
+                    <img src="logo-footer.png" alt="MAKEVENT" class="h-8 lg:h-12 w-auto object-contain">
+                </div>
+            </div>
+            <div class="md:col-span-3 space-y-2 text-sm text-gray-400">
+                <p class="font-bold text-white text-base tracking-wide">MAKEVENT</p>
+                <p><a href="mailto:info@makevent.fi" class="hover:text-white transition">info@makevent.fi</a></p>
+                <p class="text-xs text-gray-600 pt-4">&copy; 2026 MAKEVENT</p>
+            </div>
+            <div class="md:col-span-2 space-y-3 text-sm text-gray-400">
+                <p class="font-bold text-white text-xs uppercase tracking-wider">Socials</p>
+                <ul class="space-y-2">
+                    <li><a href="https://www.instagram.com/makevent.fi" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-2 space-y-3 text-sm text-gray-400">
+                <p class="font-bold text-white text-xs uppercase tracking-wider">Legal</p>
+                <ul class="space-y-2">
+                    <li><a href="/kayttoehdot" class="hover:text-white transition">Käyttöehdot</a></li>
+                    <li><a href="/tietosuoja" class="hover:text-white transition">Tietosuojaseloste</a></li>
+                    <li><a href="/evasteet" class="hover:text-white transition">Evästekäytäntö</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Audience dropdowns (desktop + mobile) — open/close; options jump to Hinnasto.
+        function wireDropdown(btnId, menuId) {
+            var b = document.getElementById(btnId), m = document.getElementById(menuId);
+            if (!b || !m) return;
+            b.addEventListener('click', function (e) { e.stopPropagation(); m.classList.toggle('hidden'); });
+        }
+        wireDropdown('audienceBtn', 'audienceMenu');
+        wireDropdown('audienceBtnM', 'audienceMenuM');
+        document.addEventListener('click', function () {
+            ['audienceMenu', 'audienceMenuM'].forEach(function (id) {
+                var m = document.getElementById(id); if (m) m.classList.add('hidden');
+            });
+        });
+
+        // Mobile menu (full-screen overlay)
+        var mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenu) {
+            var openMenu = function () { mobileMenu.classList.remove('hidden'); requestAnimationFrame(function () { mobileMenu.classList.add('open'); }); };
+            var closeMenu = function () { mobileMenu.classList.remove('open'); setTimeout(function () { mobileMenu.classList.add('hidden'); }, 250); };
+            document.getElementById('menuBtn').addEventListener('click', openMenu);
+            document.getElementById('menuClose').addEventListener('click', closeMenu);
+            mobileMenu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+        }
+    </script>
+</body>
+</html>

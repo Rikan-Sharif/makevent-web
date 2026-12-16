@@ -20,40 +20,48 @@
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <style>
-        /* The app's colours, the same as in every MAKEVENT email (server:
-           internal/mailer/template.go), so the page a confirmation email opens
-           looks like the email and the app rather than the website. */
+        /* The app's font (Encode Sans Semi Expanded, cut to the Latin letters),
+           served from this site: Regular for text and titles, Medium for a
+           button's label, Bold for strong text. */
+        @font-face { font-family: 'Encode Sans Semi Expanded'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/encode-sans-semi-expanded-400.woff) format('woff'); }
+        @font-face { font-family: 'Encode Sans Semi Expanded'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/encode-sans-semi-expanded-500.woff) format('woff'); }
+        @font-face { font-family: 'Encode Sans Semi Expanded'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/encode-sans-semi-expanded-700.woff) format('woff'); }
+        /* The app's colours, text styles and button, the same as in every
+           MAKEVENT email (server: internal/mailer/template.go), so the page a
+           confirmation email opens looks like the email and the app rather
+           than the website. */
         :root {
             --page: #091216;
             --panel: #0A1F29;
             --line: #2F4149;
-            --text: #CFD6E0;
+            --text: #FFFFFF;
             --strong: #FFFFFF;
             --muted: #9AA5AD;
-            --button: #FFFFFF;
-            --button-ink: #0A1B23;
+            --button-line: #FFFFFF;
+            --font: 'Encode Sans Semi Expanded', Arial, Helvetica, sans-serif;
         }
         html, body { margin: 0; background: var(--page); }
         body {
             min-height: 100vh; display: flex; flex-direction: column;
             color: var(--text); overflow-wrap: break-word;
-            font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            font: 400 15.9px/1.25 var(--font);
             -webkit-font-smoothing: antialiased;
         }
         main { box-sizing: border-box; width: 100%; max-width: 480px; margin: 0 auto; padding: 40px 16px; flex: 1; }
-        .brand {
-            display: flex; align-items: center; justify-content: center; gap: 10px;
-            margin: 0 0 24px; text-decoration: none;
-            color: var(--strong); font-size: 22px; font-weight: 700; letter-spacing: 3px;
-        }
+        .brand { display: block; width: 206px; margin: 0 auto 24px; }
+        .brand img { display: block; width: 206px; height: 24px; }
         .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; }
-        h1 { margin: 0 0 16px; color: var(--strong); font-size: 20px; line-height: 1.3; }
+        /* The app's dialog title (Regular 22.9) and the text under it (Regular 15.9). */
+        h1 { margin: 0 0 16px; color: var(--strong); font-size: 22.9px; line-height: 1.25; font-weight: 400; }
         p { margin: 0 0 16px; }
-        .note { color: var(--muted); font-size: 14px; }
+        .note { color: var(--muted); font-size: 12px; }
         .state > :last-child { margin-bottom: 0; }
+        /* The app's button: a thin white outline pill with a Medium label, a
+           little bigger than in the app so a finger finds it. */
         .btn {
-            display: inline-block; margin: 8px 0 0; padding: 13px 28px; border: 0; border-radius: 999px;
-            background: var(--button); color: var(--button-ink); font: inherit; font-weight: 700;
+            display: inline-block; margin: 8px 0 0; padding: 12px 28px;
+            border: 1px solid var(--button-line); border-radius: 999px;
+            background: transparent; color: var(--strong); font: 500 15.9px/1.25 var(--font);
             text-decoration: none; cursor: pointer;
         }
         a:focus-visible, .btn:focus-visible { outline: 2px solid var(--strong); outline-offset: 3px; }
@@ -65,7 +73,7 @@
 <body>
 
     <main>
-        <a href="/" class="brand"><img src="/verify-email/makevent-mark.png" width="26" height="26" alt="">MAKEVENT</a>
+        <a href="/" class="brand"><img src="/Logo.png" width="206" height="24" alt="MAKEVENT"></a>
 
         <div class="panel">
 

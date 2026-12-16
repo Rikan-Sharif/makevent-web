@@ -15,81 +15,113 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vahvista sähköposti — MAKEVENT</title>
     <meta name="robots" content="noindex">
-    <meta name="theme-color" content="#25193C">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#091216">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css">
+    <style>
+        /* The app's font (Encode Sans Semi Expanded, cut to the Latin letters),
+           served from this site: Regular for text and titles, Medium for a
+           button's label, Bold for strong text. */
+        @font-face { font-family: 'Encode Sans Semi Expanded'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/encode-sans-semi-expanded-400.woff) format('woff'); }
+        @font-face { font-family: 'Encode Sans Semi Expanded'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/encode-sans-semi-expanded-500.woff) format('woff'); }
+        @font-face { font-family: 'Encode Sans Semi Expanded'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/encode-sans-semi-expanded-700.woff) format('woff'); }
+        /* The app's colours, text styles and button, the same as in every
+           MAKEVENT email (server: internal/mailer/template.go), so the page a
+           confirmation email opens looks like the email and the app rather
+           than the website. */
+        :root {
+            --page: #091216;
+            --panel: #0A1F29;
+            --line: #2F4149;
+            --text: #FFFFFF;
+            --strong: #FFFFFF;
+            --muted: #9AA5AD;
+            --button-line: #FFFFFF;
+            --font: 'Encode Sans Semi Expanded', Arial, Helvetica, sans-serif;
+        }
+        html, body { margin: 0; background: var(--page); }
+        body {
+            min-height: 100vh; display: flex; flex-direction: column;
+            color: var(--text); overflow-wrap: break-word;
+            font: 400 15.9px/1.25 var(--font);
+            -webkit-font-smoothing: antialiased;
+        }
+        main { box-sizing: border-box; width: 100%; max-width: 480px; margin: 0 auto; padding: 40px 16px; flex: 1; }
+        .brand { display: block; width: 206px; margin: 0 auto 24px; }
+        .brand img { display: block; width: 206px; height: 24px; }
+        .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px 24px; }
+        /* The app's dialog title (Regular 22.9) and the text under it (Regular 15.9). */
+        h1 { margin: 0 0 16px; color: var(--strong); font-size: 22.9px; line-height: 1.25; font-weight: 400; }
+        p { margin: 0 0 16px; }
+        .note { color: var(--muted); font-size: 12px; }
+        .state > :last-child { margin-bottom: 0; }
+        /* The app's button: a thin white outline pill with a Medium label, a
+           little bigger than in the app so a finger finds it. */
+        .btn {
+            display: inline-block; margin: 8px 0 0; padding: 12px 28px;
+            border: 1px solid var(--button-line); border-radius: 999px;
+            background: transparent; color: var(--strong); font: 500 15.9px/1.25 var(--font);
+            text-decoration: none; cursor: pointer;
+        }
+        a:focus-visible, .btn:focus-visible { outline: 2px solid var(--strong); outline-offset: 3px; }
+        footer { padding: 8px 16px 32px; text-align: center; font-size: 12px; color: var(--muted); }
+        footer a { color: var(--muted); }
+        .hidden { display: none !important; }
+    </style>
 </head>
-<body class="text-white min-h-screen flex flex-col overflow-x-hidden antialiased bg-[#25193C]">
+<body>
 
-    <div class="bg-glow" aria-hidden="true"></div>
-    <div class="bg-tint" aria-hidden="true"></div>
+    <main>
+        <a href="/" class="brand"><img src="/Logo.png" width="206" height="24" alt="MAKEVENT"></a>
 
-    <header class="w-full max-w-7xl mx-auto px-5 lg:px-10 pt-6 lg:pt-8 pb-2 relative z-50">
-        <a href="/" class="block select-none w-max mx-auto lg:mx-0">
-            <img src="/Logo.png" alt="MAKEVENT" class="h-7 w-auto object-contain">
-        </a>
-    </header>
+        <div class="panel">
 
-    <main class="relative z-10 w-full max-w-xl mx-auto px-6 flex-grow flex flex-col items-center justify-center text-center gap-6 pb-16">
+            <!-- OPENING — hand off to the installed app first (it verifies via the
+                 Universal Link or the makevent:// scheme). The page itself does NOT
+                 consume the token here, so an email-scanner prefetch stays safe;
+                 in-browser verification is the fallback below. -->
+            <div id="opening" class="state hidden">
+                <h1>Avataan sovellusta…</h1>
+                <p class="note">Jos sovellus ei avaudu hetkessä, jatka alta.</p>
+            </div>
 
-        <!-- OPENING — hand off to the installed app first (it verifies via the
-             Universal Link or the makevent:// scheme). The page itself does NOT
-             consume the token here, so an email-scanner prefetch stays safe;
-             in-browser verification is the fallback below. -->
-        <div id="opening" class="hidden flex flex-col items-center gap-4">
-            <h1 class="grad-text text-3xl font-extrabold tracking-tight">Avataan sovellusta…</h1>
-            <p class="text-white/70 text-sm max-w-md">Jos sovellus ei avaudu hetkessä, jatka alta.</p>
+            <!-- PROMPT (fallback — no app installed) — shown only with a token. -->
+            <div id="prompt" class="state hidden">
+                <h1>Vahvista sähköposti</h1>
+                <p>Viimeistele tilisi vahvistamalla sähköpostiosoitteesi alta.</p>
+                <button id="verifyBtn" type="button" class="btn">Vahvista sähköposti</button>
+            </div>
+
+            <!-- WORKING -->
+            <div id="working" class="state hidden">
+                <h1>Vahvistetaan…</h1>
+            </div>
+
+            <!-- SUCCESS -->
+            <div id="success" class="state hidden">
+                <h1>Sähköposti vahvistettu</h1>
+                <p>Palaa MAKEVENT-sovellukseen jatkaaksesi.</p>
+                <a href="makevent://verified" class="app-link btn">Avaa sovellus</a>
+            </div>
+
+            <!-- ERROR (invalid / expired / already used / missing token).
+                 The most common case in practice: the app already consumed the
+                 single-use token (Universal Link opened it), so the browser copy is
+                 "too late" — reassure rather than alarm, and bounce back to the app. -->
+            <div id="error" class="state hidden">
+                <h1>Linkki on jo käytetty</h1>
+                <p id="errorMsg">
+                    Jos vahvistit sähköpostisi jo sovelluksessa, kaikki on kunnossa — palaa sovellukseen. Muuten linkki on vanhentunut; avaa sovellus ja lähetä uusi vahvistuslinkki.
+                </p>
+                <a href="makevent://verified" class="app-link btn">Avaa sovellus</a>
+            </div>
+
         </div>
-
-        <!-- PROMPT (fallback — no app installed) — shown only with a token. -->
-        <div id="prompt" class="hidden flex flex-col items-center gap-6">
-            <h1 class="grad-text text-4xl sm:text-5xl font-extrabold tracking-tight">Vahvista sähköposti</h1>
-            <p class="text-white/80 text-base max-w-md">Viimeistele tilisi vahvistamalla sähköpostiosoitteesi alta.</p>
-            <button id="verifyBtn" type="button"
-                class="rounded-full bg-[#29A52F] px-9 py-3.5 text-base font-extrabold tracking-wide">
-                Vahvista sähköposti
-            </button>
-        </div>
-
-        <!-- WORKING -->
-        <div id="working" class="hidden flex flex-col items-center gap-4">
-            <h1 class="grad-text text-3xl font-extrabold tracking-tight">Vahvistetaan…</h1>
-        </div>
-
-        <!-- SUCCESS -->
-        <div id="success" class="hidden flex flex-col items-center gap-6">
-            <h1 class="grad-text text-4xl sm:text-5xl font-extrabold tracking-tight">Sähköposti vahvistettu</h1>
-            <p class="text-white/80 text-base max-w-md">Palaa MAKEVENT-sovellukseen jatkaaksesi.</p>
-            <a href="makevent://verified"
-                class="app-link rounded-full bg-[#29A52F] px-7 py-3 text-sm font-extrabold tracking-wide">
-                Avaa sovellus
-            </a>
-        </div>
-
-        <!-- ERROR (invalid / expired / already used / missing token).
-             The most common case in practice: the app already consumed the
-             single-use token (Universal Link opened it), so the browser copy is
-             "too late" — reassure rather than alarm, and bounce back to the app. -->
-        <div id="error" class="hidden flex flex-col items-center gap-6">
-            <h1 class="grad-text text-4xl sm:text-5xl font-extrabold tracking-tight">Linkki on jo käytetty</h1>
-            <p id="errorMsg" class="text-white/80 text-base max-w-md">
-                Jos vahvistit sähköpostisi jo sovelluksessa, kaikki on kunnossa — palaa sovellukseen. Muuten linkki on vanhentunut; avaa sovellus ja lähetä uusi vahvistuslinkki.
-            </p>
-            <a href="makevent://verified"
-                class="app-link rounded-full bg-[#29A52F] px-7 py-3 text-sm font-extrabold tracking-wide">
-                Avaa sovellus
-            </a>
-        </div>
-
     </main>
 
-    <footer class="w-full pt-8 pb-10 px-10 mt-auto relative z-50 text-center text-xs text-gray-500">
-        <a href="mailto:info@makevent.fi" class="hover:text-white transition">info@makevent.fi</a> &nbsp;·&nbsp; &copy; 2026 MAKEVENT
+    <footer>
+        <a href="mailto:info@makevent.fi">info@makevent.fi</a> &nbsp;·&nbsp; &copy; 2026 MAKEVENT
     </footer>
 
     <script>

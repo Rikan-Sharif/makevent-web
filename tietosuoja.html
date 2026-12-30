@@ -32,7 +32,7 @@
 
     <main class="w-full max-w-3xl mx-auto px-6 pb-16 flex-grow legal text-[15px] leading-relaxed text-gray-300">
         <h1 class="text-white text-3xl font-extrabold mb-1">Tietosuojaseloste</h1>
-        <p class="text-gray-500 text-sm mb-8">MAKEVENT — versio 2.3 · Voimassa 17.10.2026 alkaen</p>
+        <p class="text-gray-500 text-sm mb-8">MAKEVENT — versio 3.0 · Voimassa 30.12.2026 alkaen</p>
 
         <h2 id="rekisterinpitaja">1. Rekisterinpitäjä</h2>
 
@@ -57,6 +57,10 @@
 
         <p>Tiliin tallennetaan lisäksi sen luontiaika, tieto sähköpostiosoitteen vahvistamisesta, tilin palvelutaso (maksuton tai maksullinen), hyväksymiesi käyttöehtojen versio ja hyväksymisaika, viimeksi hyväksymäsi tai sovelluksessa luetuksi kuittaamasi tietosuojaselosteen versio ja ajankohta sekä käyttöanalytiikkaa koskeva valintasi ja aika, jolloin annoit suostumuksen.</p>
 
+        <p>Kun vaihdat tilisi sähköpostiosoitteen, tallennamme aiemman ja uuden osoitteen sekä peruutuslinkin tiivisteen. Jos aiempi osoite oli vahvistettu, sille lähetetään linkki, jolla vaihdon voi perua 7 päivän ajan.</p>
+
+        <p>Yritystili voi lisäksi antaa toisen sähköpostiosoitteen tilin palauttamista varten. Kun pyydät salasanan vaihtoa, vaihtokoodi lähetetään myös siihen kirjautumisosoitteesi lisäksi. Osoitteen lisääminen, vaihtaminen ja poistaminen vaatii salasanasi tai uuden kirjautumisen Applella tai Googlella. Emme vahvista tätä osoitetta.</p>
+
         <h3>Profiilitiedot (vapaaehtoiset)</h3>
 
         <p>Profiilikuva, ammatti tai titteli, kaupunki, lyhyt esittelyteksti sekä Instagram-, Spotify- ja verkkosivulinkit.</p>
@@ -66,12 +70,15 @@
         <ul>
             <li>– luomasi tapahtumat (esimerkiksi nimi, kuvaus, aika, osoite ja sijainti, kuvat, onko tapahtuma julkinen vai yksityinen sekä kutsutut) sekä tapahtumaluonnokset</li>
             <li>– lähettämäsi viestit ja liitteet sekä keskustelut, joihin kuulut (rooli, liittymisaika, viimeksi luettu viesti ja mykistys)</li>
+            <li>– viesteihin lisäämäsi reaktiot (emoji) sekä viestit, joissa mainitset toisen jäsenen @-merkillä; mainitut jäsenet tallennetaan viestin yhteyteen</li>
+            <li>– viestin välittäminen toiseen keskusteluun (Välitä) tai yksityinen vastaus ryhmäkeskustelun viestiin: viestistä tallentuu kopio kohdekeskusteluun</li>
+            <li>– ryhmä- ja tapahtumakeskustelun järjestelmäviestit, jotka kertovat, kuka lisättiin, liittyi, poistui tai poistettiin ja kuka vaihtoi keskustelun nimen tai kuvan</li>
             <li>– tykkäykset, seuraamasi paikat ja käyttäjät, kaveruudet ja kaveripyynnöt sekä tapahtuma- ja keskustelukutsut vastauksineen</li>
             <li>– estämäsi käyttäjät ja paikat sekä mykistämäsi paikat</li>
             <li>– sovelluksen sinulle näyttämät ilmoitukset</li>
             <li>– tekemäsi ilmoitukset asiattomasta sisällöstä sekä muiden käyttäjien sinusta tai viesteistäsi tekemät ilmoitukset</li>
             <li>– sovelluksessa lähettämäsi palaute ja yhteydenotot</li>
-            <li>– Luvat ja ilmoitukset -lomakkeisiin tallentamasi tiedot, kuten pelastussuunnitelma liitteineen. Lomakkeissa voi olla sinun ja muiden henkilöiden (esimerkiksi turvallisuus- tai ensiapuvastaavan) nimiä, puhelinnumeroita ja sähköpostiosoitteita, ja alueen käyttölupaa koskevassa lomakkeessa Y-tunnus tai henkilötunnus.</li>
+            <li>– Luvat ja ilmoitukset -lomakkeisiin tallentamasi tiedot, kuten pelastussuunnitelma liitteineen. Lomakkeissa voi olla sinun ja muiden henkilöiden (esimerkiksi turvallisuus- tai ensiapuvastaavan) nimiä, puhelinnumeroita ja sähköpostiosoitteita sekä hakijan tai järjestäjän Y-tunnus. Henkilötunnusta ei tallenneta: jos sellainen kirjoitetaan lomakkeen tekstikenttään, se poistetaan tallennettaessa. Liitteiden sisältöä ei käydä läpi.</li>
         </ul>
 
         <p>Jos edustat paikkaa yritystilillä, käsittelemme lisäksi paikan tietoja, paikkaan liitettyjä työntekijätilejä ja viestejä, jotka paikka lähettää seuraajilleen.</p>
@@ -85,6 +92,7 @@
             <li>– Kun etusivun syöte haetaan, koordinaatit lähetetään palvelimellemme sillä tarkkuudella, jonka laite antaa. Palvelin käyttää niitä vain syötteen järjestämiseen eikä tallenna niitä tietokantaan. Pyynnön osoite koordinaatteineen tallentuu kuitenkin palvelimen lokiin yhdessä IP-osoitteesi kanssa (katso <a href="#palvelinlokit">Palvelinlokit</a>).</li>
             <li>– Kartta keskitetään sijaintiisi, joten karttapalvelu Mapbox saa tiedon alueesta, jonka karttaa katsot (katso <a href="#vastaanottajat">kohta 4</a>).</li>
             <li>– Sijaintia ei liitetä käyttötilastoihin eikä virheraportteihin.</li>
+            <li>– Jos lähetät sijaintisi keskusteluun, se tallennetaan viestinä (katso Sijainnin jakaminen keskusteluun).</li>
         </ul>
 
         <p>Voit perua sijaintiluvan tai sallia vain likimääräisen sijainnin laitteen asetuksista. Ilman sijaintia syöte järjestetään Helsingin keskustan mukaan.</p>
@@ -108,24 +116,37 @@
 
         <h3>Puhelinnumerokutsut</h3>
 
-        <p>Kun kutsut tapahtumaan henkilön, joka ei vielä käytä MAKEVENTia, tallennamme hänen puhelinnumeronsa tapahtuman ja sinun käyttäjätunnisteesi yhteyteen. MAKEVENT ei lähetä kutsutulle mitään: sovellus avaa tekstiviestisovelluksesi valmiilla viestillä, jonka lähetät itse.</p>
+        <p>Kun kutsut tapahtumaan henkilön, joka ei vielä käytä MAKEVENTia, tallennamme hänen puhelinnumeronsa tapahtuman ja sinun käyttäjätunnisteesi yhteyteen 30 päiväksi. Kun kutsut yhteystietosi MAKEVENTiin (Kutsu MAKEVENTiin), tallennamme hänen puhelinnumeronsa ja sinun käyttäjätunnisteesi 30 päiväksi, jotta kaveripyyntösi odottaa häntä, jos hän liittyy. Uusi kutsu MAKEVENTiin samaan numeroon aloittaa 30 päivää alusta. Numeroa, jolla on jo MAKEVENT-tili, ei tallenneta. MAKEVENT ei lähetä kutsutulle mitään: sovellus avaa tekstiviestisovelluksesi valmiilla viestillä, jonka lähetät itse.</p>
 
-        <p>Kun joku rekisteröityy sähköpostiosoitteella ja ilmoittaa saman puhelinnumeron, hän saa odottavat kutsut automaattisesti ja hänet lisätään tapahtumien keskusteluihin. Jos sinut on kutsuttu puhelinnumerollasi ja haluat numerosi poistettavan, ota yhteyttä osoitteeseen <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>.</p>
+        <p>Kun joku rekisteröityy sähköpostiosoitteella ja ilmoittaa saman puhelinnumeron, odottavat tapahtumakutsut ja kutsujien kaveripyynnöt näkyvät hänen ilmoituksissaan. Tapahtuman keskusteluun hänet lisätään, kun hän hyväksyy kutsun, ja kaveriksi, kun hän hyväksyy pyynnön. Jos sinut on kutsuttu puhelinnumerollasi ja haluat numerosi poistettavan, ota yhteyttä osoitteeseen <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>.</p>
 
         <h3>Kuvat, videot ja tiedostot</h3>
 
-        <p>Voit lisätä kuvia profiiliin, tapahtumiin, paikkoihin ja keskusteluihin sekä lähettää keskusteluissa videoita ja muita tiedostoja (enintään 50 Mt). Sovellus ei käytä kameraa, vaan kuvat valitaan laitteen kuvavalitsimella. Tiedostot tallennetaan palvelimellemme.</p>
+        <p>Voit lisätä kuvia profiiliin, tapahtumiin, paikkoihin ja keskusteluihin sekä lähettää keskusteluissa videoita ja muita tiedostoja (enintään 50 Mt). Kuvat valitaan laitteen kuvavalitsimella; keskusteluissa voit myös ottaa kuvan kameralla. Keskustelun liitevalikko näyttää kuvakirjastosi viimeisimmät kuvat ja videot ruudukkona. Sovellus pyytää luvan kuvakirjastoon, kun avaat liitevalikon ensimmäisen kerran. Voit sallia vain valitut kuvat (iPhone ja Android 14 tai uudempi) tai kieltäytyä, jolloin voit silti lähettää kuvia laitteen omalla kuvavalitsimella. Ruudukko luetaan laitteellasi, ja palvelimellemme tallentuu vain kuva tai video, jonka lähetät. Sovellus pyytää kameraan luvan ja käyttää kameraa vain, kun otat kuvan, ja kuva tallennetaan palvelimellemme vasta, kun lähetät sen. Tiedostot tallennetaan palvelimellemme.</p>
 
         <ul>
-            <li>– Kaikki palvelimelle ladatut tiedostot avautuvat suoralla linkillä ilman kirjautumista. Profiilikuvat ja julkisten tapahtumien kuvat näkyvät kaikille. Keskusteluihin lähetetyt tiedostot tallennetaan satunnaiseen, vaikeasti arvattavaan osoitteeseen, mutta kuka tahansa, jolla on linkki, voi avata tiedoston.</li>
-            <li>– Keskusteluun lähetetty kuva tai video tallennetaan sellaisenaan. Jos tiedostossa on metatietoja, kuten kuvauspaikan sijainti, ne voivat tallentua mukana. Poista sijaintitieto ennen lähettämistä, jos et halua jakaa sitä.</li>
-            <li>– Sovelluksessa rajattavista kuvista, kuten profiilikuvasta, metatiedot poistuvat iPhonessa rajauksen yhteydessä. Android-laitteilla sijaintitieto voi säilyä.</li>
+            <li>– Lupalomakkeiden liitteitä lukuun ottamatta kaikki palvelimelle ladatut tiedostot avautuvat suoralla linkillä ilman kirjautumista. Profiilikuvat ja julkisten tapahtumien kuvat näkyvät kaikille. Keskusteluihin lähetetyt tiedostot tallennetaan satunnaiseen, vaikeasti arvattavaan osoitteeseen, mutta kuka tahansa, jolla on linkki, voi avata tiedoston. Luvat ja ilmoitukset -lomakkeiden liitteet eivät avaudu ilman kirjautumista.</li>
+            <li>– Palvelimemme poistaa keskusteluun lähettämistäsi kuvista ja profiilikuvastasi sijainti- ja laitetiedot (esimerkiksi kuvauspaikan sekä kameran merkin ja mallin), ja JPEG-, PNG- tai WebP-kuva, josta niitä ei voi poistaa, hylätään. Samat tiedot poistetaan keskusteluun lähetetyistä HEIC-kuvista sekä MP4-, MOV-, M4V- ja 3GP-videoista. Muunlainen tiedosto, kuten GIF, tallennetaan sellaisenaan, ja videossa voi silti olla kuvausaika tai toimintakameran sijaintiraita. Poista sijaintitieto tällaisesta tiedostosta ennen lähettämistä, jos et halua jakaa sitä.</li>
             <li>– Kun tallennat kuvan tai videon keskustelusta, se tallentuu vain omaan laitteeseesi.</li>
+        </ul>
+
+        <h3>Ääniviestit</h3>
+
+        <p>Voit lähettää keskusteluihin ääniviestejä. Sovellus pyytää luvan mikrofoniin ja nauhoittaa vain silloin, kun nauhoitat viestiä. Nauhoite tallennetaan palvelimellemme äänitiedostona yhdessä viestin keston ja äänenvoimakkuuskäyrän kanssa; laitteesi laskee käyrän äänestä viestin aaltomuotoa varten. Ääniviesti näkyy ja kuuluu keskustelun jäsenille kuten muutkin liitteet, ja tiedosto avautuu suoralla linkillä samoin ehdoin kuin muut keskusteluun lähetetyt tiedostot. Ääniviestejä ei litteroida eikä niiden sisältöä analysoida.</p>
+
+        <h3>Sijainnin jakaminen keskusteluun</h3>
+
+        <p>Voit lähettää sijaintisi keskusteluun (liitevalikon Sijainti). Sovellus lukee silloin laitteesi tarkan sijainnin sijaintiluvallasi ja lähettää sen viestinä: viestiin tallennetaan koordinaatit ja lähin katuosoite, jos sellainen löytyy. Sijainti lähetetään vain, kun itse valitset niin, ja keskustelun jäsenet näkevät sen kuten muutkin viestit.</p>
+
+        <ul>
+            <li>– Osoite haetaan Digitransit-palvelusta, joka saa jaetun sijainnin koordinaatit ja IP-osoitteesi.</li>
+            <li>– Viestin pieni kartta on Mapboxin karttakuva. Jokaisen viestin näkevän laite hakee kuvan Mapboxista, joka saa jaetun sijainnin koordinaatit ja katsojan IP-osoitteen.</li>
+            <li>– Kartan napauttaminen avaa sijainnin laitteesi karttasovelluksessa (esimerkiksi Apple Kartat tai Google Maps), joka käsittelee sitä oman tietosuojakäytäntönsä mukaisesti.</li>
         </ul>
 
         <h3>Push-ilmoitukset</h3>
 
-        <p>Kun olet kirjautunut eikä ilmoituksia ole estetty laitteen asetuksista, tallennamme laitteesi ilmoitustunnisteen, käyttöjärjestelmän (iOS tai Android) ja tiedon siitä, mihin tiliin tunniste kuuluu.</p>
+        <p>Kun olet kirjautunut eikä ilmoituksia ole estetty laitteen asetuksista, tallennamme laitteesi ilmoitustunnisteen, käyttöjärjestelmän (iOS tai Android) ja tiedon siitä, mihin tiliin tunniste kuuluu. Jos puhelimeen on kirjautunut useita tilejä, tunniste tallennetaan kullekin niistä, jotta jokainen tili saa ilmoituksensa puhelimeen.</p>
 
         <p>Ilmoitukset välitetään Googlen Firebase Cloud Messaging -palvelun kautta ja iPhoneen lisäksi Applen ilmoituspalvelun kautta. Ilmoitus sisältää siinä näkyvän tekstin. Keskusteluviestin ilmoituksessa on viestin koko teksti, lähettäjän käyttäjänimi tai keskustelun nimi ja lähettäjän profiilikuvan osoite. Muissa ilmoituksissa on esimerkiksi tapahtuman tai paikan nimi. Ilmoituspalvelu voi luoda laitteelle tunnisteen jo sovelluksen käynnistyessä ennen kirjautumista. Emme käytä Firebasen analytiikka- tai mainostoimintoja.</p>
 
@@ -145,10 +166,12 @@
             <li>– asennustunniste ja aika</li>
             <li>– toiminto, esimerkiksi sovelluksen avaaminen, välilehden vaihto, tapahtuman tai paikan avaaminen, haku, kategorian valinta, tykkäys, paikan seuraaminen, jakaminen, kaveripyynnön lähettäminen tai hyväksyminen, viestin lähettäminen, tapahtuman luominen, kirjautuminen tai rekisteröityminen</li>
             <li>– kohteen tyyppi ja tunniste, esimerkiksi avatun tapahtuman tai paikan tunniste. Kaveripyynnössä kohteena on toisen käyttäjän tunniste ja tapahtumaa luotaessa luomasi tapahtuman tunniste.</li>
-            <li>– taustatiedot: alusta (iOS tai Android), mistä sovellus on asennettu (esimerkiksi App Store, TestFlight tai Google Play), tilin tyyppi (tavallinen tai yritys) sekä toimintoon liittyviä lisätietoja, kuten valittu kategoria, kirjautumistapa, hakusanan pituus tai epäonnistumisen syy.</li>
+            <li>– taustatiedot: alusta (iOS tai Android), mistä sovellus on asennettu (esimerkiksi App Store, TestFlight tai Google Play), tilin tyyppi (tavallinen tai yritys) sekä toimintoon liittyviä lisätietoja, kuten valittu kategoria, kirjautumistapa, hakusanat ja hakutulosten määrä tai epäonnistumisen syy.</li>
         </ul>
 
-        <p>Käyttötapahtumiin ei tallenneta viestien sisältöä, hakusanoja, sijaintia, nimeäsi eikä sähköpostiosoitettasi. Palvelin ei tallenna IP-osoitettasi sellaisenaan, vaan siitä salaisella avaimella lasketun tiivisteen. Tiiviste ei ole anonyymi tieto, koska avaimen haltija voi periaatteessa selvittää siitä IP-osoitteen.</p>
+        <p>Käyttötapahtumiin ei tallenneta viestien sisältöä, sijaintia, nimeäsi eikä sähköpostiosoitettasi. Palvelin ei tallenna IP-osoitettasi sellaisenaan, vaan siitä salaisella avaimella lasketun tiivisteen. Tiiviste ei ole anonyymi tieto, koska avaimen haltija voi periaatteessa selvittää siitä IP-osoitteen.</p>
+
+        <p>Hakusanat: Kun haet sovelluksessa, käyttötapahtumaan tallennetaan kirjoittamasi hakusanat (enintään 80 merkkiä), valittu kategoria sekä löytyneiden tapahtumien ja paikkojen määrä. Näin näemme, mitä haetaan ja mitä ei löydy, ja voimme parantaa hakua. Kuten muutkin käyttötapahtumat, niitä ei lähetetä, jos olet kytkenyt käyttötilastot pois, ja ne liitetään tiliisi vain, jos olet antanut käyttöanalytiikkasuostumuksen. Älä kirjoita hakuun henkilötietoja.</p>
 
         <p>Ilman suostumusta käyttötapahtumia ei liitetä tiliisi. Koska osa niistä sisältää esimerkiksi luomasi tapahtuman tunnisteen, ne voidaan silti yhdistää sinuun, joten käsittelemme niitä henkilötietoina.</p>
 
@@ -168,7 +191,7 @@
 
         <h3 id="palvelinlokit">Palvelinlokit</h3>
 
-        <p>Palvelimemme kirjaa lokiin jokaisesta sille tulevasta pyynnöstä (sovellus, jaettujen tapahtuma- ja paikkalinkkien sivut, LATAA SOVELLUS -linkki, käyttöehtojen ja tietosuojaselosteen verkkosivut sekä makevent.fi-sivuston yhteydenottolomake ja sähköpostiosoitteen vahvistus) IP-osoitteen, ajan, pyynnön tyypin ja koko osoitteen parametreineen (esimerkiksi syötteen sijaintikoordinaatit ja hakusanat), sovelluksen tai selaimen tunnistetiedot (User-Agent, josta näkyy esimerkiksi laitetyyppi) sekä vastauksen tilan, koon ja keston. Osoitteessa voi näkyä käyttäjän, tapahtuman tai keskustelun tunniste. Lisäksi palvelin kirjaa epäonnistuneet pyynnöt (osoite ilman parametreja, tila ja virheen syy) ja joissakin virhetilanteissa sähköpostiosoitteen, esimerkiksi jos vahvistusviestin lähettäminen epäonnistuu. Tietokannan lokiin voi kirjautua käyttäjänimi, sähköpostiosoite tai puhelinnumero, kun rekisteröityessä tai tilin tietoja muutettaessa annettu tieto on jo toisen tilin käytössä.</p>
+        <p>Palvelimemme kirjaa lokiin jokaisesta sille tulevasta pyynnöstä (sovellus, jaettujen tapahtuma-, paikka- ja ystävälinkkien sivut, LATAA SOVELLUS -linkki, käyttöehtojen ja tietosuojaselosteen verkkosivut sekä makevent.fi-sivuston yhteydenottolomake ja sähköpostiosoitteen vahvistus) IP-osoitteen, ajan, pyynnön tyypin ja koko osoitteen parametreineen (esimerkiksi syötteen sijaintikoordinaatit ja hakusanat), sovelluksen tai selaimen tunnistetiedot (User-Agent, josta näkyy esimerkiksi laitetyyppi) sekä vastauksen tilan, koon ja keston. Osoitteessa voi näkyä käyttäjän, tapahtuman tai keskustelun tunniste. Lisäksi palvelin kirjaa epäonnistuneet pyynnöt (osoite ilman parametreja, tila ja virheen syy) ja joissakin virhetilanteissa sähköpostiosoitteen, esimerkiksi jos vahvistusviestin lähettäminen epäonnistuu. Tietokannan lokiin voi kirjautua käyttäjänimi, sähköpostiosoite tai puhelinnumero, kun rekisteröityessä tai tilin tietoja muutettaessa annettu tieto on jo toisen tilin käytössä.</p>
 
         <p>Kun avaat tapahtuman lippulinkin, pyyntö kulkee palvelimemme kautta. Klikkauksesta tallennetaan tietokantaan vain tapahtuma, linkin tyyppi ja aika.</p>
 
@@ -176,13 +199,17 @@
 
         <p>Kun rekisteröidyt sähköpostiosoitteella, lähetämme sinulle vahvistuslinkin, ja kun pyydät salasanan vaihtoa, lähetämme vaihtokoodin. Linkit ja koodit tallennetaan vain tiivisteinä. Kun lähetät meille sähköpostia tai käytät makevent.fi-sivuston yhteydenottolomaketta, käsittelemme viestisi ja yhteystietosi. Lomakkeen viestiä ei tallenneta tietokantaan, vaan se välitetään sähköpostina osoitteeseen <a href="mailto:info@makevent.fi">info@makevent.fi</a>.</p>
 
+        <h3>Tilaukset</h3>
+
+        <p>Jos ostat Premium-, Pro- tai Pro yrittäjätili -tilauksen, tiliisi tallennetaan tilauksen tyyppi, sen päättymisaika ja tieto siitä, onko tilaus ostettu sovelluskaupasta vai onko MAKEVENT myöntänyt sen. Jos ostat yhden lisäjulkisen tapahtuman (kertaosto), tiliisi tallennetaan oston kauppa (App Store tai Google Play), kaupan antama ostotunnus, tuote, ostoaika, tieto siitä, onko kyseessä testiosto, aika, jolloin ostettu tapahtuma käytettiin, ja tapahtuma, johon se käytettiin, sekä mahdollinen hyvitysaika. Tilaus tai kertaosto ostetaan ja maksetaan App Storessa tai Google Playssa. Maksu ja maksutiedot käsitellään kokonaan Applen tai Googlen palvelussa, emmekä näe korttitietojasi. Ostoja hallitaan RevenueCat-palvelun avulla: kun käytät sovellusta kirjautuneena, sovellus kertoo RevenueCatille tilisi tunnisteen, jotta ostojesi tila voidaan tarkistaa, myös silloin, kun sinulla ei ole tilausta. Palvelimemme hakee RevenueCatilta tilisi ostot ja saa siltä ilmoituksia ostoista ja hyvityksistä (katso <a href="#vastaanottajat">kohta 4</a>).</p>
+
         <h3>Muualta saatavat tiedot</h3>
 
         <p>Saamme sinua koskevia tietoja myös:</p>
 
         <ul>
             <li>– Applelta tai Googlelta, kun kirjaudut niiden kautta</li>
-            <li>– muilta käyttäjiltä, esimerkiksi kun joku lähettää sinulle kaveripyynnön tai viestin, kutsuu sinut tapahtumaan puhelinnumerollasi tai ilmoittaa sisällöstäsi, tai kun puhelinnumerosi on hänen osoitekirjassaan</li>
+            <li>– muilta käyttäjiltä, esimerkiksi kun joku lähettää sinulle kaveripyynnön tai viestin, kutsuu sinut tapahtumaan tai MAKEVENTiin puhelinnumerollasi tai ilmoittaa sisällöstäsi, tai kun puhelinnumerosi on hänen osoitekirjassaan</li>
             <li>– julkisista lähteistä (katso alla).</li>
         </ul>
 
@@ -205,16 +232,17 @@
             <li>– osoitehaku tapahtumaa luotaessa</li>
             <li>– Luvat ja ilmoitukset -lomakkeiden tallentaminen</li>
             <li>– yritystilien toiminnot, kuten paikan tietojen muokkaaminen ja viestit seuraajille</li>
+            <li>– maksullisten tilausten (Premium, Pro ja Pro yrittäjätili) ja kertaostettujen lisäjulkisten tapahtumien toimittaminen sekä ostojen tilan tarkistaminen</li>
         </ul>
 
         <h3>Oikeutettu etu (GDPR 6 art. 1 f)</h3>
 
         <ul>
-            <li>– Laitekohtaiset käyttötilastot ja virheraportit: Palvelun kehittäminen ja virheiden korjaaminen. Haluamme tietää, mitä ominaisuuksia käytetään ja mikä ei toimi. Arvioimme, että käsittely ei ylitä etujasi, koska tapahtumia ei liitetä tiliisi, IP-osoitetta ei tallenneta sellaisenaan eikä viestien tai hakujen sisältöä kerätä. Voit kytkeä käyttötilastot pois tai vastustaa käsittelyä (katso <a href="#oikeutesi">kohta 7</a>).</li>
+            <li>– Laitekohtaiset käyttötilastot ja virheraportit: Palvelun kehittäminen ja virheiden korjaaminen. Haluamme tietää, mitä ominaisuuksia käytetään ja mikä ei toimi. Arvioimme, että käsittely ei ylitä etujasi, koska tapahtumia ei liitetä tiliisi, IP-osoitetta ei tallenneta sellaisenaan eikä viestien sisältöä kerätä, ja hakusanoja käytetään vain haun parantamiseen. Voit kytkeä käyttötilastot pois tai vastustaa käsittelyä (katso <a href="#oikeutesi">kohta 7</a>).</li>
             <li>– Sovelluksen versio: päivityksistä kertominen, vanhojen sovellusversioiden tuen hallinta ja kirjautumisen toimivuus.</li>
             <li>– Palvelinlokit: tietoturva, väärinkäytösten estäminen ja selvittäminen, vianetsintä sekä koosteiset tilastot Palvelun toiminnasta (esimerkiksi kuinka usein haku ei löydä mitään).</li>
             <li>– Moderointi ja turvallisuus: julkaistavan sisällön automaattinen tarkistus sanalistan avulla, ilmoitusten käsittely, estot ja ylläpidon toimintaloki.</li>
-            <li>– Kaverihaku ja puhelinnumerokutsut niiden henkilöiden osalta, jotka eivät käytä MAKEVENTia: käyttäjien etu löytää tuttunsa ja kutsua heidät tapahtumiin. Kaverihaussa numeroita ei tallenneta.</li>
+            <li>– Kaverihaku ja puhelinnumerokutsut niiden henkilöiden osalta, jotka eivät käytä MAKEVENTia: käyttäjien etu löytää tuttunsa ja kutsua heidät tapahtumiin ja MAKEVENTiin. Kaverihaussa numeroita ei tallenneta.</li>
             <li>– Viestien ja tapahtumien säilyttäminen tilin poiston jälkeen: muiden käyttäjien keskustelujen ja tapahtumien säilyminen ehjinä.</li>
             <li>– Paikkojen julkiset tiedot ja yhteydenotot paikkoihin: Palvelun sisällön tuottaminen.</li>
             <li>– Palautteen ja yhteydenottojen käsittely sekä varmuuskopiot tietojen palauttamiseksi vikatilanteissa.</li>
@@ -225,6 +253,7 @@
         <ul>
             <li>– Käyttötapahtumien liittäminen tiliisi (Käyttöanalytiikka).</li>
             <li>– Laitteen sijainnin käyttö etäisyyksien näyttämiseen ja syötteen järjestämiseen. Suostumus annetaan ja perutaan laitteen sijaintiluvalla.</li>
+            <li>– Kameran, mikrofonin, kuvakirjaston ja sijainnin käyttö keskusteluissa: kuvan ottaminen, kuvien ja videoiden valinta liitevalikon ruudukosta, ääniviestin nauhoittaminen ja sijaintisi lähettäminen. Suostumus annetaan laitteen kamera-, mikrofoni-, kuvakirjasto- ja sijaintiluvilla sekä jokaisella lähetyksellä erikseen, ja luvat voi perua laitteen asetuksista.</li>
             <li>– Osoitekirjan lukeminen kaverihakua varten. Suostumus annetaan ja perutaan laitteen yhteystietoluvalla.</li>
         </ul>
 
@@ -246,7 +275,8 @@
             <li>– Tykkäämäsi julkiset menneet tapahtumat ja seuraamasi paikat voi hakea Palvelun rajapinnasta ilman kirjautumista. Tulevat tykkäämäsi tapahtumat voivat nähdä vain sinä ja kaverisi. Käyttäjän estäminen päättää ystävyyden hänen kanssaan.</li>
             <li>– Seuraamasi paikan omistaja näkee sinut paikan seuraajien listassa.</li>
             <li>– Tapahtuman järjestäjä näkee tapahtumaan kutsutut, heidän vastauksensa ja sen, onko kutsuttu jo avannut kutsuilmoituksen.</li>
-            <li>– Viestisi ja liitteesi näkyvät keskustelun jäsenille.</li>
+            <li>– Viestisi, liitteesi ja viesteihin lisäämäsi reaktiot näkyvät keskustelun jäsenille. Kun ryhmäkeskusteluun lisätään uusi jäsen, lisääjä valitsee, näkeekö hän keskustelun aiemmat viestit.</li>
+            <li>– Ystävälinkki (Lisää ystävä -näkymän linkki ja QR-koodi) osoittaa palvelimemme sivulle, jonka osoitteessa on tilisi tunniste. Sivulla näkyy vain käyttäjänimesi, ja se aukeaa ilman kirjautumista kaikille, joilla on linkki. Poistetun tilin linkki ei nimeä ketään.</li>
             <li>– Julkiset tapahtumat näkyvät kaikille, yksityiset tapahtumat vain kutsutuille.</li>
             <li>– Seuraamasi paikan omistaja voi lähettää sinulle viestejä MAKEVENTin kautta. Voit mykistää tai estää paikan.</li>
         </ul>
@@ -259,12 +289,13 @@
 
         <ul>
             <li>– Hetzner Online GmbH (Saksa): palvelin ja varmuuskopiot. Palvelin ja varmuuskopiot sijaitsevat Helsingissä, Suomessa, ja niissä ovat kaikki Palvelun tiedot.</li>
-            <li>– Resend (Yhdysvallat): sähköpostien lähettäminen (vahvistuslinkit, salasanan vaihtokoodit ja yhteydenottolomakkeen viestit). Resend käsittelee vastaanottajan osoitetta ja viestin sisältöä.</li>
+            <li>– Resend (Yhdysvallat): sähköpostien lähettäminen (vahvistuslinkit, salasanan vaihtokoodit, yhteydenottolomakkeen viestit sekä viranomaiselle toimitettavat Luvat ja ilmoitukset -lomakkeet liitteineen). Resend käsittelee vastaanottajan osoitetta ja viestin sisältöä.</li>
             <li>– Zoho Mail (EU): sähköpostilaatikkomme, joihin tulevat osoitteisiin <a href="mailto:info@makevent.fi">info@makevent.fi</a>, <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a> ja <a href="mailto:legal@makevent.fi">legal@makevent.fi</a> lähetetyt viestit.</li>
             <li>– Google: push-ilmoitusten välitys sisältöineen (Firebase Cloud Messaging), Google-kirjautuminen ja Google Play.</li>
             <li>– Apple: push-ilmoitusten välitys iPhoneen sisältöineen, Applella kirjautuminen ja App Store.</li>
-            <li>– Mapbox (Yhdysvallat): karttaruudut. Mapbox saa laitteesi IP-osoitteen, sovelluksen tunnistetiedot ja tiedon katsomastasi kartta-alueesta. Sijaintiasi ei lähetetä Mapboxille, mutta koska kartta keskitetään sijaintiisi, ladatuista karttaruuduista näkyy likimääräinen alueesi.</li>
-            <li>– Digitransit (Suomi): osoite-ehdotukset tapahtumaa luotaessa. Palvelu saa kirjoittamasi tekstin (vähintään kolme merkkiä) ja IP-osoitteesi, ei sijaintiasi.</li>
+            <li>– RevenueCat, Inc. (Yhdysvallat): tilausten ja kertaostojen hallinta. RevenueCat saa MAKEVENT-tilisi tunnisteen (satunnainen tunnus, ei nimeä, sähköpostiosoitetta tai puhelinnumeroa), App Storen tai Google Playn ostotiedot ja kuitit sekä ostojesi tilan. Se näkee lisäksi laitteesi IP-osoitteen sekä sovelluksen ja käyttöjärjestelmän version. Mainostunnistetta ei välitetä.</li>
+            <li>– Mapbox (Yhdysvallat): karttaruudut. Mapbox saa laitteesi IP-osoitteen, sovelluksen tunnistetiedot ja tiedon katsomastasi kartta-alueesta. Laitteesi sijaintia ei lähetetä Mapboxille, mutta koska kartta keskitetään sijaintiisi, ladatuista karttaruuduista näkyy likimääräinen alueesi. Kun keskusteluun jaetun sijainnin karttakuva ladataan, Mapbox saa jaetun sijainnin koordinaatit.</li>
+            <li>– Digitransit (Suomi): osoite-ehdotukset tapahtumaa luotaessa ja keskusteluun jaetun sijainnin osoite. Palvelu saa kirjoittamasi tekstin (vähintään kolme merkkiä) tai jaetun sijainnin koordinaatit sekä IP-osoitteesi.</li>
             <li>– OpenStreetMap Foundation (Nominatim, Iso-Britannia): ylläpitäjämme voivat hakea tapahtuman osoitteelle koordinaatit, jolloin osoite lähetetään palveluun.</li>
             <li>– Ulkoiset kuvapalvelimet: osa tapahtumien ja paikkojen kuvista ladataan suoraan alkuperäiseltä julkaisijalta, kuten Helsingin kaupungin tai paikan omalta palvelimelta, ja maiden liput (esimerkiksi jalkapallon MM-otteluissa) palvelusta flagcdn.com. Kuvan palvelin näkee laitteesi IP-osoitteen.</li>
             <li>– makevent.fi-sivusto: sivusto toimii GitHub Pages -palvelussa (GitHub, Yhdysvallat), ja sivut lataavat fontit Google Fontsista, tyylikirjaston Tailwindin jakelupalvelusta sekä sovelluskauppojen merkit Applen ja Wikimedian palvelimilta. Nämä palvelut näkevät kävijän IP-osoitteen. Sivusto ei käytä evästeitä eikä analytiikkaa.</li>
@@ -272,11 +303,11 @@
 
         <p>Apple ja Google toimivat kirjautumis- ja sovelluskauppapalveluissaan itsenäisinä rekisterinpitäjinä omien tietosuojaselosteidensa mukaisesti.</p>
 
-        <p>Kerätessämme tapahtumatietoja julkisilta verkkosivuilta käytämme myös muita palveluita, kuten Anthropicin tekoälypalvelua. Niille ei välitetä käyttäjiemme tietoja.</p>
+        <p>Kerätessämme ja kirjoittaessamme tapahtumatietoja julkisilta verkkosivuilta ja paikkojen julkisista Instagram-julkaisuista käytämme myös muita palveluita, kuten Anthropicin ja Cloudflaren tekoälypalveluita, Bright Dataa ja Google Placesia. Niille ei välitetä käyttäjiemme tietoja.</p>
 
         <h3>Viranomaiset</h3>
 
-        <p>Luovutamme tietoja viranomaisille vain silloin, kun laki sitä edellyttää.</p>
+        <p>Luovutamme tietoja viranomaisille vain silloin, kun laki sitä edellyttää, sekä seuraavassa tapauksessa: kun lähetät Luvat ja ilmoitukset -lomakkeen ja valtuutat MAKEVENTin toimittamaan sen, lähetämme valmiin lomakkeen (PDF) ja liitteet sähköpostilla lomakkeessa nimetylle viranomaiselle (sähköposti kulkee Resendin kautta). Viranomaisen saaman kopion poistaminen ei ole meidän hallinnassamme.</p>
 
         <h2 id="siirrot">5. Siirrot EU/ETA-alueen ulkopuolelle</h2>
 
@@ -284,8 +315,9 @@
 
         <ul>
             <li>– Google ja Apple: push-ilmoitukset sisältöineen (myös keskusteluviestien teksti) ja ilmoitustunnisteet, Apple- ja Google-kirjautuminen sekä sovelluskaupat.</li>
-            <li>– Mapbox: IP-osoite, sovelluksen tunnistetiedot ja katsottu kartta-alue.</li>
+            <li>– Mapbox: IP-osoite, sovelluksen tunnistetiedot, katsottu kartta-alue sekä keskusteluun jaetun sijainnin koordinaatit.</li>
             <li>– Resend: vastaanottajan sähköpostiosoite ja sähköpostien sisältö.</li>
+            <li>– RevenueCat: tilin tunniste, ostotiedot ja kuitit, tilauksen ja kertaostojen tila sekä IP-osoite.</li>
             <li>– GitHub, Google Fonts, Tailwindin jakelupalvelu, Apple ja Wikimedia: makevent.fi-sivuston kävijän IP-osoite.</li>
             <li>– Ulkoiset kuvapalvelimet voivat sijaita EU/ETA-alueen ulkopuolella.</li>
             <li>– OpenStreetMap Foundation sijaitsee Iso-Britanniassa, jonka tietosuojan tason Euroopan komissio on todennut riittäväksi.</li>
@@ -299,16 +331,21 @@
 
         <ul>
             <li>– Tili- ja profiilitiedot: kunnes poistat tilisi.</li>
-            <li>– Tapahtumat kuvineen ja lupalomakkeineen: kunnes sinä tai ylläpito poistaa tapahtuman. Menneitä tapahtumia ei poisteta automaattisesti, eivätkä tapahtumat poistu tilin poiston yhteydessä.</li>
+            <li>– Tilauksen tiedot: tilauksen tyyppi ja päättymisaika säilyvät tilillä ja tilin poiston jälkeen sen anonymisoidussa tietueessa (katso alla). RevenueCatilla olevat tietosi poistetaan, kun poistat tilisi (jos RevenueCatiin ei saada yhteyttä, palvelimemme pitää poistetun tilin tunnisteen odotuslistalla ja yrittää uudelleen noin kymmenen päivän ajan). Apple ja Google säilyttävät ostotietoja omien ehtojensa mukaisesti.</li>
+            <li>– Ostetut lisäjulkiset tapahtumat: kunnes poistat tilisi; ostokirjaukset poistetaan silloin. Ostettu tapahtuma ei vanhene.</li>
+            <li>– Tapahtumat kuvineen: kunnes sinä tai ylläpito poistaa tapahtuman. Menneitä tapahtumia ei poisteta automaattisesti, eivätkä tapahtumat poistu tilin poiston yhteydessä.</li>
+            <li>– Luvat ja ilmoitukset -lomakkeet liitteineen: kunnes tapahtuma poistetaan, kuitenkin enintään 12 kuukautta tapahtuman päättymisen jälkeen (jos tapahtumalla ei ole päättymisaikaa, alkamisen jälkeen). Sen jälkeen lomakkeet poistetaan automaattisesti. Lomakkeet kuuluvat tapahtumalle: ne säilyvät, kun poistat tilisi (katso alla).</li>
             <li>– Tapahtumaluonnokset: kunnes julkaiset tai poistat luonnoksen tai poistat tilisi.</li>
             <li>– Tykkäykset, seuraamiset, kaveruudet, kutsut, estot ja mykistykset: kunnes poistat ne itse tai poistat tilisi.</li>
-            <li>– Sovelluksen ilmoitukset: kunnes poistat tilisi tai ilmoitukseen liittyvä tapahtuma tai keskustelu poistetaan. Vanhoja ilmoituksia ei poisteta automaattisesti.</li>
-            <li>– Viestit ja liitteet: niin kauan kuin keskustelu on olemassa. Yksittäistä viestiä ei tällä hetkellä voi poistaa. Viestit poistuvat, kun keskustelu tai siihen liittyvä tapahtuma poistetaan. Keskustelusta poistuminen ei poista lähettämiäsi viestejä. Reaaliaikapalvelin pitää viimeisimpiä viestejä muistissa enintään 24 tuntia niiden toimittamiseksi.</li>
-            <li>– Lataamasi tiedostot (kuvat, videot, liitteet ja profiilikuva): palvelimelle tallennettuja tiedostoja ei tällä hetkellä poisteta automaattisesti silloinkaan, kun viesti, keskustelu, tapahtuma tai tili poistetaan. Poistamme ne pyynnöstä.</li>
-            <li>– Puhelinnumerokutsut: kunnes numerolla rekisteröidytään, tapahtuma poistetaan tai kutsuja poistaa tilinsä.</li>
-            <li>– Ilmoitustunnisteet: kunnes poistat tilisi tai ilmoituspalvelu ilmoittaa tunnisteen vanhentuneen. Kun kirjaudut ulos eikä laitteelle jää muita kirjautuneita tilejä, sovellus mitätöi tunnisteen, ja palvelimemme poistaa sen seuraavan lähetysyrityksen yhteydessä. Jos vaihdat tiliä tai laitteelle jää kirjautuneeksi toinen tili, tunniste siirretään laitteella käytössä olevalle tilille viimeistään, kun sovellus seuraavan kerran käynnistetään. Palvelin poistaa tilisi ilmoitustunnisteet myös, kun vaihdat salasanan tai sähköpostiosoitteen tai kirjaudut ulos kaikilta laitteilta; laite rekisteröi tunnisteensa uudelleen.</li>
-            <li>– Salasanan vaihtokoodit (voimassa 30 minuuttia) ja sähköpostiosoitteen vahvistuslinkit (voimassa 24 tuntia) tallennetaan tiivisteinä. Vaihtokoodien tiivisteet poistetaan viimeistään tilin poiston yhteydessä. Vahvistuslinkkien tiivisteitä ei poisteta automaattisesti.</li>
-            <li>– Palaute: palautetta ei poisteta automaattisesti, ja se säilyy myös tilin poiston jälkeen.</li>
+            <li>– Sovelluksen ilmoitukset: kunnes poistat tilisi tai ilmoitukseen liittyvä tapahtuma tai keskustelu poistetaan. Ilmoitus poistuu listaltasi kaksi viikkoa sen ensimmäisen katselukerran jälkeen tai kun pyyhkäiset sen pois. Ilmoituksia ei poisteta palvelimeltamme automaattisesti.</li>
+            <li>– Viestit ja liitteet (myös ääniviestit ja jaetut sijainnit): niin kauan kuin keskustelu on olemassa. Voit poistaa oman viestisi (Poista viesti): sen teksti ja tiedostot poistuvat kaikilta, ja keskusteluun jää merkintä "Viesti poistettu". Jos viestistä on tehty ilmoitus asiattomasta sisällöstä, sen sisältö ja tiedostot säilytetään todisteena ilmoituksen käsittelyä varten. Viestit poistuvat myös, kun keskustelu tai siihen liittyvä tapahtuma poistetaan. Keskustelusta poistuminen ei poista lähettämiäsi viestejä. Reaaliaikapalvelin pitää viimeisimpiä viestejä muistissa enintään 24 tuntia niiden toimittamiseksi.</li>
+            <li>– Profiilikuva: kunnes vaihdat tai poistat kuvan tai poistat tilisi. Kuvatiedosto poistetaan silloin myös palvelimelta.</li>
+            <li>– Tiedostot: keskustelun tiedostot (kuvat, videot, ääniviestit ja liitteet) poistetaan palvelimelta, kun poistat viestin (jollei toinen viesti käytä samaa tiedostoa) tai kun keskustelu poistetaan; ilmoitetun viestin tiedostot säilytetään todisteena. Muita lataamasi tiedostoja (esimerkiksi tapahtumien ja paikkojen kuvia) ei tällä hetkellä poisteta automaattisesti silloinkaan, kun tapahtuma tai tili poistetaan. Poistamme ne pyynnöstä.</li>
+            <li>– Puhelinnumerokutsut tapahtumiin: 30 päivää kutsusta, tai kunnes numerolla rekisteröidytään, tapahtuma poistetaan tai kutsuja poistaa tilinsä.</li>
+            <li>– Kutsut MAKEVENTiin puhelinnumerolla: 30 päivää viimeisimmästä kutsusta, tai kunnes numerolla rekisteröidytään tai kutsuja poistaa tilinsä.</li>
+            <li>– Ilmoitustunnisteet: kunnes poistat tilisi tai ilmoituspalvelu ilmoittaa tunnisteen vanhentuneen. Jos puhelimeen on kirjautunut useita tilejä, tunniste on tallennettuna kullekin niistä. Kun kirjaudut ulos tililtä puhelimessa, sovellus poistaa kyseisen tilin tunnisteen; kun yhtään tiliä ei ole kirjautuneena, sovellus mitätöi lisäksi tunnisteen, ja palvelimemme poistaa sen seuraavan lähetysyrityksen yhteydessä. Tilin tunniste, jonka tili ei ole enää kirjautuneena puhelimeen, poistetaan myös, kun puhelin seuraavan kerran rekisteröi tunnisteensa. Tili säilyttää enintään kymmenen uusinta tunnistetta. Palvelin poistaa tilisi ilmoitustunnisteet myös, kun vaihdat salasanan tai sähköpostiosoitteen tai kirjaudut ulos kaikilta laitteilta; laite rekisteröi tunnisteensa uudelleen.</li>
+            <li>– Salasanan vaihtokoodit (voimassa 30 minuuttia) ja sähköpostiosoitteen vahvistuslinkit (voimassa 24 tuntia) tallennetaan tiivisteinä. Vaihtokoodien ja vahvistuslinkkien tiivisteet poistetaan viimeistään tilin poiston yhteydessä.</li>
+            <li>– Palaute: palautetta ei poisteta automaattisesti; se poistetaan, kun poistat tilisi.</li>
             <li>– Sähköpostit ja yhteydenottolomakkeen viestit: säilyvät postilaatikossamme, kunnes poistamme ne.</li>
             <li>– Ilmoitukset asiattomasta sisällöstä: tekemäsi ilmoitukset poistetaan, kun poistat tilisi. Sinusta tai viesteistäsi tehdyt ilmoitukset säilyvät.</li>
             <li>– Käyttötilastot: 24 kuukautta, minkä jälkeen ne poistetaan automaattisesti. Tiliisi liitetyt käyttötapahtumat poistetaan myös, kun poistat tilisi.</li>
@@ -324,8 +361,12 @@
         <p>Välittömästi:</p>
 
         <ul>
-            <li>– Nimesi korvataan tekstillä "Poistettu käyttäjä", ja käyttäjänimi, sähköpostiosoite, puhelinnumero, ammatti, kaupunki, esittelyteksti, linkit, profiilikuvan liitos tiliin, salasana, Apple- tai Google-kirjautumisen tunniste ja analytiikkasuostumus poistetaan.</li>
-            <li>– Kaveruudet, seuraamiset (myös sinua seuraavat), estot molempiin suuntiin, tykkäykset, ryhmä- ja tapahtumakeskustelujen jäsenyydet, keskustelu- ja tapahtumakutsut, tapahtumaluonnokset, sovelluksen ilmoitukset, tiliisi liitetyt käyttötapahtumat, tekemäsi ilmoitukset asiattomasta sisällöstä, paikkojen estot ja mykistykset, salasanan vaihtokoodit, lähettämäsi puhelinnumerokutsut ja ilmoitustunnisteet poistetaan.</li>
+            <li>– Nimesi korvataan tekstillä "Poistettu käyttäjä", ja käyttäjänimi, sähköpostiosoite, puhelinnumero, ammatti, kaupunki, esittelyteksti, linkit, profiilikuvan liitos tiliin, salasana, Apple- tai Google-kirjautumisen tunniste ja analytiikkasuostumus poistetaan. Aiemmat ja uudet sähköpostiosoitteesi (sähköpostiosoitteen vaihtojen kirjaukset) sekä yritystilin toinen sähköpostiosoite poistetaan.</li>
+            <li>– Kaveruudet, seuraamiset (myös sinua seuraavat), estot molempiin suuntiin, tykkäykset, ryhmä- ja tapahtumakeskustelujen jäsenyydet, keskustelukutsut, sinulle lähetetyt tapahtumakutsut, tapahtumaluonnokset, tapahtumiin ehdottamasi muutokset, luomiesi tapahtumien versiohistoria, sovelluksen ilmoitukset, tiliisi liitetyt käyttötapahtumat, lähettämäsi palaute, tekemäsi ilmoitukset asiattomasta sisällöstä, paikkojen estot ja mykistykset, salasanan vaihtokoodit, vahvistuslinkit, lähettämäsi puhelinnumerokutsut ja ilmoitustunnisteet poistetaan.</li>
+            <li>– Profiilikuvatiedosto poistetaan palvelimelta.</li>
+            <li>– Ostettujen lisäjulkisten tapahtumien kirjaukset poistetaan. Jo käytetyn ostetun tapahtuman julkaisu ei muutu.</li>
+            <li>– Asiakastietosi poistetaan RevenueCatista (katso <a href="#sailytysajat">kohta 6</a>, jos RevenueCatiin ei saada yhteyttä). Tilin poistaminen ei peru App Storen tai Google Playn tilausta, joten peru tilaus kaupan tilausasetuksista ennen tilin poistamista.</li>
+            <li>– Jos kirjauduit Applella, MAKEVENT peruu tilin Apple-kirjautumisen yhteyden Applen palvelussa.</li>
             <li>– Omistamasi paikat irrotetaan tilistäsi.</li>
         </ul>
 
@@ -333,10 +374,10 @@
 
         <ul>
             <li>– lähettämäsi viestit, joissa lähettäjäksi näkyy "Poistettu käyttäjä", sekä kahdenkeskiset keskustelut toisen osapuolen nähtävinä</li>
-            <li>– luomasi tapahtumat kuvineen ja lupalomakkeineen</li>
-            <li>– lataamasi tiedostot, myös profiilikuvatiedosto. Poistamme ne pyynnöstä.</li>
-            <li>– palaute, sinusta tehdyt ilmoitukset sekä laitekohtaiset käyttötilastot, virheraportit, lokit ja varmuuskopiot edellä kerrotun ajan</li>
-            <li>– anonymisoitu tilitietue: tilin tunniste, luonti- ja poistoaika, kertomasi poiston syy, käyttöehtojen ja tietosuojaselosteen versiot sekä hyväksymis- tai kuittausajat, analytiikkasuostumuksen antamisaika sekä tekniset viittaukset, kuten keskustelun luoja tai paikan työntekijä.</li>
+            <li>– luomasi tapahtumat kuvineen sekä niiden Luvat ja ilmoitukset -lomakkeet liitteineen. Lomakkeet kuuluvat tapahtumalle ja poistetaan sen mukana, viimeistään 12 kuukautta tapahtuman päättymisen jälkeen (<a href="#sailytysajat">kohta 6</a>). Tapahtumiin lähettämäsi kutsut säilyvät vieraiden paikkoina tapahtumassa.</li>
+            <li>– viesteissäsi olevat tiedostot (ne säilyvät viestien mukana) sekä muut lataamasi tiedostot (kuvat, videot ja liitteet). Poistamme ne pyynnöstä.</li>
+            <li>– sinusta tehdyt ilmoitukset sekä laitekohtaiset käyttötilastot, virheraportit, lokit ja varmuuskopiot edellä kerrotun ajan</li>
+            <li>– anonymisoitu tilitietue: tilin tunniste, luonti- ja poistoaika, kertomasi poiston syy, tilin palvelutaso, tilauksen tyyppi ja päättymisaika, käyttöehtojen ja tietosuojaselosteen versiot sekä hyväksymis- tai kuittausajat, analytiikkasuostumuksen antamisaika sekä tekniset viittaukset, kuten keskustelun luoja tai paikan työntekijä.</li>
         </ul>
 
         <p>Säilytämme viestit ja tapahtumat, koska ne ovat osa muiden käyttäjien keskusteluja ja tapahtumia. Jos haluat jonkin tietyn viestin, tiedoston tai tapahtuman poistettavan, ota yhteyttä osoitteeseen <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>.</p>
@@ -346,9 +387,9 @@
         <p>Sinulla on tietosuoja-asetuksen mukaan oikeus:</p>
 
         <ul>
-            <li>– Saada pääsy tietoihisi (15 art.). Kohdasta Profiili → valikko (kolme pistettä) → Omat tiedot tai tule unohdetuksi → LATAA TIEDOT saat JSON-tiedoston, jossa ovat profiilisi, tykkäykset, seuraamiset, kaveruudet, keskustelujäsenyydet, lähettämiesi viestien tekstit, luomasi tapahtumat ja luonnokset, saamasi ja lähettämäsi kutsut, estot ja mykistykset, omistamasi paikat, tekemäsi ilmoitukset asiattomasta sisällöstä, sovelluksen ilmoitukset ja tiliisi liitetyt käyttötapahtumat. Muut sinua koskevat tiedot, kuten lähettämäsi tiedostot, palautteet, puhelinnumerokutsut ja hyväksymistiedot, saat pyytämällä osoitteesta <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>.</li>
+            <li>– Saada pääsy tietoihisi (15 art.). Kohdasta Profiili → valikko (kolme pistettä) → Omat tiedot tai tule unohdetuksi → LATAA TIEDOT saat JSON-tiedoston, jossa ovat profiilisi, suostumus- ja hyväksymistietosi, tykkäykset, seuraamiset, kaveruudet, keskustelujäsenyydet, lähettämiesi viestien tekstit ja lisäämäsi reaktiot, luomasi tapahtumat, luonnokset ja muutosehdotukset, keskusteluihin kiinnittämäsi kortit ja tallentamasi sarjat, tapahtumiesi tarkastushistoria, luomiesi tai hoitamiesi tapahtumien Luvat ja ilmoitukset -lomakkeet (vastaukset, liitteiden tiedot ja latauslinkit sekä viranomaisille tehdyt lähetykset), ostetut lisäjulkiset tapahtumat, saamasi ja lähettämäsi kutsut (myös puhelinnumeroihin lähetetyt), estot ja mykistykset, omistamasi paikat, lähettämäsi palaute, tekemäsi ilmoitukset asiattomasta sisällöstä, sovelluksen ilmoitukset, laitteesi ilmoitustunnisteet, aiemmat sähköpostiosoitteesi, sovelluksen versio ja tiliisi liitetyt käyttötapahtumat. Lähettämäsi tiedostot eivät ole tiedostossa; saat ne ja muut sinua koskevat tiedot pyytämällä osoitteesta <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>.</li>
             <li>– Oikaista tietosi (16 art.). Voit muokata profiilia ja tilin tietoja sovelluksessa. Puhelinnumeron poistaminen ja muut korjaukset tehdään pyynnöstä.</li>
-            <li>– Poistaa tietosi (17 art.). Tilin voi poistaa kohdassa Profiili → valikko (kolme pistettä) → Omat tiedot tai tule unohdetuksi → POISTA TILI PYSYVÄSTI. Poisto vahvistetaan salasanalla. Jos olet rekisteröitynyt Applella tai Googlella, tililläsi ei ole salasanaa, eikä poisto tällä hetkellä onnistu sovelluksessa. Lähetä silloin poistopyyntö osoitteeseen <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>. Mitä poistetaan ja mitä säilyy, kerrotaan <a href="#sailytysajat">kohdassa 6</a>.</li>
+            <li>– Poistaa tietosi (17 art.). Tilin voi poistaa kohdassa Profiili → valikko (kolme pistettä) → Omat tiedot tai tule unohdetuksi → POISTA TILI PYSYVÄSTI. Poisto vahvistetaan salasanalla. Jos olet rekisteröitynyt Applella tai Googlella, tililläsi ei ole salasanaa, ja poisto vahvistetaan kirjautumalla uudelleen samalla Apple- tai Google-tunnuksella, jolla loit tilin. Jos poisto ei onnistu sovelluksessa, esimerkiksi vanhalla sovellusversiolla, lähetä poistopyyntö osoitteeseen <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>. Mitä poistetaan ja mitä säilyy, kerrotaan <a href="#sailytysajat">kohdassa 6</a>.</li>
             <li>– Rajoittaa käsittelyä (18 art.), esimerkiksi silloin, kun kiistät tietojen paikkansapitävyyden.</li>
             <li>– Siirtää tietosi (20 art.). LATAA TIEDOT -toiminnon JSON-tiedosto on koneluettava.</li>
             <li>– Vastustaa oikeutettuun etuun perustuvaa käsittelyä (21 art.), kuten laitekohtaisia käyttötilastoja ja virheraportteja. Käyttötilastot voit kytkeä pois sovelluksen asetuksista kohdassa Profiili → valikko (kolme pistettä) → Lähetä anonyymejä käyttötilastoja. Voit myös vastustaa niiden keräämistä lähettämällä sähköpostia osoitteeseen <a href="mailto:privacy@makevent.fi">privacy@makevent.fi</a>. Kun kytket käyttötilastot pois, sovellus lopettaa käyttötapahtumien lähettämisen ja poistaa satunnaisen asennustunnisteen laitteeltasi. Virheraportteja lähetetään edelleen, mutta ilman asennustunnistetta. Niiden käsittelyä voit vastustaa ottamalla meihin yhteyttä.</li>
@@ -378,7 +419,7 @@
 
         <h2 id="muutokset">9. Muutokset tähän selosteeseen</h2>
 
-        <p>Päivitämme selostetta, kun Palvelu tai tietojen käsittely muuttuu. Selosteen alussa on sen versio ja voimaantulopäivä. Ilmoitamme olennaisista muutoksista sovelluksessa tai sähköpostitse. Tämä versio 2.3 korvaa aiemman version 2.2.</p>
+        <p>Päivitämme selostetta, kun Palvelu tai tietojen käsittely muuttuu. Selosteen alussa on sen versio ja voimaantulopäivä. Ilmoitamme olennaisista muutoksista sovelluksessa tai sähköpostitse. Tämä versio 3.0 korvaa aiemman version 2.3.</p>
 
         <h2 id="yhteystiedot">10. Yhteystiedot</h2>
 
